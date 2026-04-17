@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A Story to _____</title>
+    <link rel="stylesheet" href="style.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<header>
+
+</header>
+<main>
+    <div id="container">
+        <p id="title">a story to <span id="typewrite"></span></p>
+        <div id="stage" onclick="changeStage(this)">
+            <img id="img" src="img.jpg">
+            <div id="translucent" style="color: antiquewhite; opacity: 10%"></div>
+            <div id="quote" style="font-family: 'Arial Narrow',sans-serif; font-stretch: 90%; font-size: 24px; filter: blur(1px);"></div>
+        </div>
+
+    </div>
+</main>
+<footer>A Creative Coding Project for CRE209: How Stories Work</footer>
+
+</body>
+
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+<script src="grained.js"></script>
+<script>
+    var typed = new Typed('#typewrite', {
+        strings: ['edit', 'change', 'modify', 'amend', 'completely rewrite'],
+        smartBackspace: true,
+        typeSpeed: 80,
+        backSpeed: 80,
+        startDelay: 100,
+        backDelay: 1700,
+        loop: true,
+        loopCount: Infinity,
+    });
+
+    var options = {
+        "animate": true,
+        "patternWidth": 36.98,
+        "patternHeight": 452.4,
+        "grainOpacity": 0.3,
+        "grainDensity": 4.67,
+        "grainWidth": 1.99,
+        "grainHeight": 5.86
+    }
+
+    /*
+    background-color :rgb(152, 152, 152)
+    */
+
+    grained('#stage', options)
+</script>
+<script type="module" src="main.js"></script>
+<script type="module" src="quotes.js"></script>
+</html>
